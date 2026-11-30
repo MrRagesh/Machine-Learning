@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# Large screen recordings / media (kept locally, not pushed to GitHub)
+*.mov
